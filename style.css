@@ -106,7 +106,7 @@
 
   /* Logo + nav additions */
   .logo { display:flex; align-items:center; }
-  .logo img { height: 40px; width:auto; display:block; }
+  .logo img { height: 46px; width:auto; display:block; }
   .nav-links a.active { color: var(--white); }
   .menu-toggle { display:none; background:none; border:0; color:var(--white); font-size:1.6rem; cursor:pointer; }
   /* Service cards as links */
