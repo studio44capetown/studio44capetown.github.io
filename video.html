@@ -7,7 +7,14 @@
 <meta name="description" content="Brand films, adverts, social reels, music videos and event coverage in Cape Town, directed by Studio44.">
 <meta property="og:title" content="Video Production | Studio44 Cape Town">
 <meta property="og:description" content="Brand films, adverts, social reels, music videos and event coverage in Cape Town, directed by Studio44.">
-<meta property="og:image" content="https://studio44capetown.github.io/studio44-logo-white.png">
+<meta property="og:image" content="https://studio44capetown.github.io/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://studio44capetown.github.io/video.html">
+<meta property="og:site_name" content="Studio44 Cape Town">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://studio44capetown.github.io/video.html">
 <link rel="icon" type="image/svg+xml" href="studio44-mark.svg">
 <link rel="apple-touch-icon" href="favicon-180.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -20,13 +27,14 @@
 <nav>
   <div class="wrap">
     <a href="index.html" class="logo"><img src="studio44-logo-white.svg" alt="Studio44 Cape Town"></a>
-    <button class="menu-toggle" aria-label="Menu" onclick="document.querySelector('.nav-links').classList.toggle('open')">☰</button>
-    <div class="nav-links">
+    <button class="menu-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links">☰</button>
+    <div class="nav-links" id="nav-links">
       <a href="index.html#ai-employees">AI Employees</a>
       <a href="video.html" class="active">Video</a>
       <a href="podcast-music.html">Podcast &amp; Music</a>
+      <a href="index.html#work">Our work</a>
       <a href="index.html#how">How it works</a>
-      <a href="#contact" class="btn btn-beige">Get in touch</a>
+      <a href="index.html#book" class="btn btn-beige">Book a call</a>
     </div>
   </div>
 </nav>
@@ -38,7 +46,7 @@
     <p>From concept to final cut, we direct and produce video that tells your story and sells your service, with sound that's as sharp as the picture.</p>
     <div class="hero-ctas">
       <a href="https://wa.me/27676402557?text=Hi%20Studio44%2C%20I%27d%20like%20a%20quote%20for%20a%20video." class="btn btn-beige">Get a video quote</a>
-      <a href="#what" class="btn btn-ghost">What we make</a>
+      <a href="#work" class="btn btn-ghost">See our work</a>
     </div>
   </div>
 </header>
@@ -60,6 +68,25 @@
   </div>
 </section>
 
+
+<section id="work">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Portfolio</span>
+      <h2>Work we're proud of.</h2>
+      <p>Brand films, music videos, profile films and social content.</p>
+    </div>
+    <div class="work-grid">
+      <a class="work" href="https://www.youtube.com/watch?v=utdZpWN1_WI" target="_blank" rel="noopener"><div class="thumb" style="background-image:url('https://i.ytimg.com/vi/utdZpWN1_WI/hqdefault.jpg')" role="img" aria-label="CODE Clothing video thumbnail"></div><div class="meta"><span class="tag">Brand film</span><h3>CODE Clothing</h3></div></a>
+      <a class="work" href="https://www.youtube.com/watch?v=2bZjtq93Fvk" target="_blank" rel="noopener"><div class="thumb" style="background-image:url('https://i.ytimg.com/vi/2bZjtq93Fvk/hqdefault.jpg')" role="img" aria-label="JAKE AWAY – Kiss Me or Kiss Cigarettes video thumbnail"></div><div class="meta"><span class="tag">Music video</span><h3>JAKE AWAY – Kiss Me or Kiss Cigarettes</h3></div></a>
+      <a class="work" href="https://www.youtube.com/watch?v=Tb7Zxx5dz54" target="_blank" rel="noopener"><div class="thumb" style="background-image:url('https://i.ytimg.com/vi/Tb7Zxx5dz54/hqdefault.jpg')" role="img" aria-label="Nale Izodlula video thumbnail"></div><div class="meta"><span class="tag">Music video</span><h3>Nale Izodlula</h3></div></a>
+      <a class="work" href="https://drive.google.com/file/d/1LGgQumzGhHgIfmQ5BnGfkHCisGmq-RVh/view" target="_blank" rel="noopener"><div class="thumb text">INSCAPE<br>College</div><div class="meta"><span class="tag">Profile film</span><h3>INSCAPE College</h3></div></a>
+      <a class="work" href="https://www.instagram.com/reel/C6VtCNBNta5/" target="_blank" rel="noopener"><div class="thumb text">Bains<br>Whiskey</div><div class="meta"><span class="tag">Instagram reel</span><h3>Bains Whiskey</h3></div></a>
+      <a class="work" href="https://drive.google.com/drive/folders/1SGV1p_ef9MBRO6cKjGYFjgQNTQEjsVAJ" target="_blank" rel="noopener"><div class="thumb text">Vlog<br>edits</div><div class="meta"><span class="tag">Vlogs</span><h3>YouTube vlog edits</h3></div></a>
+    </div>
+  </div>
+</section>
+
 <section class="services">
   <div class="wrap">
     <div class="split">
@@ -68,7 +95,7 @@
         <h2>Directed by a sound engineer.</h2>
         <p>Most videos fail on audio. Ours don't. Every project is directed with the ear of a professional sound engineer, so your message comes through clear, from voice to music to mix.</p>
       </div>
-      <div class="panel" style="background:#1a1a18;border:1px solid #2c2b28">
+      <div class="panel panel-ink">
         <h3>Every project includes</h3>
         <ul>
           <li>Concept &amp; script support</li>
@@ -99,7 +126,7 @@
 
 <section id="contact" class="contact">
   <div class="wrap">
-    <span class="eyebrow" style="color:#9a8a6c">Contact</span>
+    <span class="eyebrow eyebrow-dark">Contact</span>
     <h2>Have a video in mind?</h2>
     <p>Tell us what you want to make and we'll come back with ideas and a quote.</p>
     <div class="contact-ctas">
@@ -111,6 +138,7 @@
 <footer>
   <div class="wrap">
     <span>© 2026 Studio44 Cape Town</span>
+    <span class="foot-links"><a href="index.html#ai-employees">AI Employees</a><a href="video.html">Video</a><a href="podcast-music.html">Podcast &amp; Music</a><a href="index.html#book">Book a call</a></span>
     <span>Cape Town, South Africa</span>
   </div>
 </footer>
@@ -119,5 +147,7 @@
   <svg viewBox="0 0 32 32"><path d="M16 3C8.8 3 3 8.7 3 15.8c0 2.5.7 4.9 2 7L3 29l6.4-2c2 1.1 4.3 1.7 6.6 1.7 7.2 0 13-5.7 13-12.8S23.2 3 16 3zm0 23.4c-2.1 0-4.1-.6-5.8-1.6l-.4-.2-3.8 1.2 1.2-3.7-.3-.4c-1.2-1.8-1.8-3.8-1.8-5.9C5.1 9.9 10 5.2 16 5.2s10.9 4.7 10.9 10.6S22 26.4 16 26.4zm6-7.9c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.2-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.6-1.6-1-.9-1.6-1.9-1.8-2.2-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.3.3-.6.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.8s1.2 3.2 1.4 3.5c.2.2 2.4 3.6 5.8 5 .8.3 1.4.5 1.9.7.8.3 1.5.2 2.1.1.6-.1 1.9-.8 2.2-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4z"/></svg>
 </a>
 
+<script src="site.js" defer></script>
+<script src="https://widgets.leadconnectorhq.com/loader.js" data-resources-url="https://widgets.leadconnectorhq.com/chat-widget/loader.js" data-widget-id="6b1baf49d2cefa55287d8668"></script>
 </body>
 </html>
