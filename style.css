@@ -144,6 +144,9 @@
   footer a { color:#cfcac0; text-decoration:none; }
   footer a:hover { color: var(--white); }
   .foot-links { display:flex; gap:18px; flex-wrap:wrap; }
+  .foot-end { display:flex; gap:18px; flex-wrap:wrap; align-items:center; }
+  .foot-gh { display:inline-flex; align-items:center; gap:6px; }
+  .foot-gh svg { display:block; }
   /* Work grid */
   .work-grid { display:grid; grid-template-columns: repeat(auto-fit, minmax(300px,1fr)); gap:24px; }
   .work { display:block; text-decoration:none; border-radius:18px; overflow:hidden; border:1px solid var(--line); background: var(--white); transition: transform .15s, border-color .15s; }
