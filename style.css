@@ -180,3 +180,10 @@
   /* WhatsApp sits bottom-left; the website chat bubble sits bottom-right */
   .wa { right:auto; left:20px; }
   @media (max-width: 760px) { .wa { left:14px; right:auto; } }
+
+  /* Offer match update */
+  .hero-note { font-size: 0.95rem !important; color: #a8a399 !important; margin: 26px 0 0 !important; }
+  .card-list { list-style: none; margin-top: 6px; }
+  .card-list li { padding: 10px 0; border-top: 1px solid #2c2b28; color: #c9c4b9; }
+  .card-list li:first-child { border-top: 0; }
+.price .new.word { font-size: 2.6rem; }
